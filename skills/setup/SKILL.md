@@ -1,31 +1,31 @@
 ---
 name: setup
-description: pstack の /poteto-mode だけを打ったときにも limae の principle が効くように、~/.claude/rules/limae.md を書く。/limae:setup で使う。
+description: Write ~/.claude/rules/limae.md so that limae's principles apply even when only pstack's /poteto-mode is typed. Use with /limae:setup.
 disable-model-invocation: true
 ---
 
 # Setup
 
-`~/.claude/rules/limae.md` を書く。Claude Code は `~/.claude/rules/` の md を新しいセッションに読み込むので、pstack の setup-pstack と同じく、rule を 1 本置けば pstack のファイルを編集せずに済む。
+Write `~/.claude/rules/limae.md`. Claude Code loads the .md files in `~/.claude/rules/` into each new session, so, as with pstack's setup-pstack, placing one rule file avoids editing pstack's files.
 
-## 手順
+## Steps
 
-1. `~/.claude/rules/` が無ければ作る。
-2. 下の「rule の中身」を、一字も変えずに `~/.claude/rules/limae.md` に書く。frontmatter は付けない。ファイルがあれば全体を上書きする。`CLAUDE.md` と `AGENTS.md` には書かない。
-3. 利用者に次を伝える。
-   - 書いたファイルの場所と、新しいセッションから効くこと。
-   - 外すときは `~/.claude/rules/limae.md` を消すこと。プラグインを無効にしただけでは rule は残る。
-   - `~/.claude/rules/design-stack.md` があれば、前の名前のときに置いた rule なので、消してよいこと。
+1. If `~/.claude/rules/` does not exist, create it.
+2. Write the "Rule content" below to `~/.claude/rules/limae.md` without changing a single character. Do not add frontmatter. If the file exists, overwrite the whole file. Do not write to `CLAUDE.md` or `AGENTS.md`.
+3. Tell the user the following.
+   - Where the file was written, and that it takes effect from new sessions.
+   - To remove it, delete `~/.claude/rules/limae.md`. Only disabling the plugin leaves the rule in place.
+   - If `~/.claude/rules/design-stack.md` exists, it is a rule placed under the previous name, so it can be deleted.
 
-## rule の中身
+## Rule content
 
-<!-- インストール先の絶対パスは版ごとに変わるので書き込まない。cache のフォルダを探すと古い版も当たるので、今の版を 1 つだけ指す installed_plugins.json を読ませる。design-mode は disable-model-invocation なので、Skill ツールでは開けない。 -->
+<!-- Do not write the absolute install path: it changes with each version. Searching the cache folders also finds old versions, so have the agent read installed_plugins.json, which points to exactly one current version. design-mode has disable-model-invocation, so it cannot be opened with the Skill tool. -->
 
 ```
 # limae (written by /limae:setup; delete this file to remove)
-poteto-mode に従っていて、UI・画面・画面の文言を作るか直す作業では、次を行う。それ以外の作業では limae を読まない。
-- `~/.claude/plugins/installed_plugins.json` の `limae@limae` の `installPath` を調べ、`<installPath>/skills/design-mode/SKILL.md` を読む。この rule は利用者が頼んで置いたものなので、Skill ツールではなく Read で開く。見つからなければ、そう 1 行書いて作業を続ける。
-- その Principles の索引から当てはまる principle を選び、leaf の SKILL.md を全文読む。
-- 当てはめた principle は、pstack の principle と同じく、名前とそれで変えた判断を返答に書く。
-- 別のエージェントにデザインの作業を丸ごと渡すときは、起動文の pstack の worker.md の行の次に `Read <installPath>/skills/design-mode/worker.md before anything else.` を置く。案出しだけを頼むときは置かない。
+When following poteto-mode to create or change UI, screens, or on-screen text, do the following. For any other work, do not read limae.
+- Look up `installPath` for `limae@limae` in `~/.claude/plugins/installed_plugins.json`, and read `<installPath>/skills/design-mode/SKILL.md`. The user asked for this rule to be placed, so open it with Read, not with the Skill tool. If it cannot be found, write one line saying so and continue the work.
+- From its Principles index, choose the principles that apply, and read each leaf SKILL.md in full.
+- As with pstack's principles, write in the reply the name of each principle you applied and the decision it changed.
+- To hand a whole design task to another agent, put `Read <installPath>/skills/design-mode/worker.md before anything else.` on the line after pstack's worker.md line in the prompt. Do not add it when asking only for ideas.
 ```

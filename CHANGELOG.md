@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.14.0
+
+- スキルの本文（SKILL.md 14 本と frontmatter の description、design-mode の `norma.md` と `worker.md`、`techniques/` の索引と手法）を英語にした。英語の版が正で、Claude Code が読み込むのは英語のファイルだけ。
+- 日本語版は `docs/ja/` の下に、`skills/` と `techniques/` と同じ構成で置いた。英語のファイル `X` の日本語版は `docs/ja/X`。中身は英語版と同じで、食い違うときは英語版に従う。
+- add-technique は、手法を英語で `techniques/` に足し、同じ中身の日本語版を `docs/ja/techniques/` に足すようにした。
+- `/limae:setup` が書く rule の中身も英語にした。前に `/limae:setup` を実行していれば、`~/.claude/rules/limae.md` は日本語のまま残る。日本語のままでも同じファイルを読むので動く。英語にするときは `/limae:setup` をもう一度実行する（同じファイルを上書きする）。
+
 ## 0.13.0
 
 - design-mode が走らせるツールを、`design-lint` から名前を変えた `norma` にした。コマンドは `norma`、設定のファイルは `norma.json`、抑止のコメントは `norma-disable-next-line` と `norma-disable-line` になる。決まりは `skills/design-mode/norma.md`（前は `design-lint.md`）。

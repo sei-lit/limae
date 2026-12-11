@@ -1,36 +1,36 @@
 ---
 name: research-existing-designs
-description: 指定されたデザイン（UI に限らない。告知・紙・動画・パッケージなども）の事例を複数集め、そのデザインの特徴、全体の傾向、現在のトレンドに一般化し、design-mode で形を選ぶときに組み合わせの候補として並べる型にする。/limae:research-existing-designs、「このデザインの事例を集めて」「既存のデザインの傾向を調べて」の要求時に使う。
+description: Collect several examples of a given kind of design (not only UI, but also announcements, print, video, packaging, and so on), generalize them into the design's distinguishing features, overall tendencies, and current trends, and turn them into patterns to lay out as candidates for combination when choosing a form in design-mode. Use on /limae:research-existing-designs, or when asked to "collect examples of this design" or "look into the tendencies of existing designs".
 disable-model-invocation: true
 ---
 
 # Research Existing Designs
 
-独自性は、既にある型の組み合わせと組み換えで出す（principle-originality-in-the-arrangement）。組み合わせる型を知るために、指定されたデザインの事例を集めて一般化する。結果は design-mode で形を選ぶ前に幅を出すときの材料にする。`techniques/` にはためない。
+Originality comes from combining and rearranging existing patterns (principle-originality-in-the-arrangement). To know which patterns to combine, collect examples of the given design and generalize them. Use the result as material when laying out the range before choosing a form in design-mode. Do not save it to `techniques/`.
 
-## 調べる前に
+## Before researching
 
-調べる対象のデザインと、何のために調べるかを確かめる。design-mode から使うときは、目的の 2 つが調べる理由になる。対象の範囲（媒体・用途・地域など）か理由があいまいなら、推測で埋めず、聞くことを絞って依頼者に聞き、その返答では調べずに止まる。
+Confirm the design to research and what the research is for. When this is used from design-mode, the two parts of the purpose are the reason for the research. If the scope of the subject (medium, use, region, and so on) or the reason is unclear, do not fill it in with a guess. Narrow down what to ask, ask the requester, and stop in that reply without researching.
 
-道具は、その実行環境にあるもの（web の検索、ページの読み取り、画像を見ることなど）を使う。集め方と、どこで集めるのをやめるかは任せる。
+Use the tools available in the environment (web search, reading pages, viewing images, and so on). How to collect, and when to stop collecting, are up to you.
 
-## 結果が満たすこと
+## What the result must meet
 
-型を取り違えないための条件。一部の出し手や見つけた場所の癖を、そのデザイン全体の型と読み違えるのを防ぐ。
+These conditions keep patterns from being misread. They prevent mistaking the habits of a few makers, or of the places where examples were found, for a pattern of the design as a whole.
 
-- 事例ごとに、出どころ（URL・書名など）、時期、見つけた場所が残っている。出どころを残せない事例は使わない。名前を知っていて直接当たった事例は、見つけた場所を「直接」とする。
-- 事例ごとに書くのは、確かめたこと（構成・要素・文言・色・大きさ・動き・媒体）だけ。画像や実物を見て確かめたこと、中身（ファイルやコードなど）を開いて確かめたこと、文で読んだだけのことが分かれている。作り手が意図したものと受け手に見えるものが違えば（表示が欠けているなど）、両方ある。
-- 特徴（ほかの種類のデザインと分けている点）・全体の傾向・現在のトレンドの 3 つが、事実（事例の番号付き）と解釈（一般化）に分かれている。
-  - 全体の傾向は、半分以上の事例に共通する型で、何件中何件で見たかが添えてある。
-  - 現在のトレンドは、直近 2 年の事例でそれより前より増えた型と減った型。直近 2 年とそれより前に、時期を確かめた事例がそれぞれ 3 件以上あるときだけ書き、比べた件数を添える。記事や解説に書かれたトレンドで、事例で確かめていないものは、確かめていない記述として分けてある。
-  - 一般化するのは 5 件以上集まったときだけ。8 件に届かなければ、件数が少ないと書いてある。
-- 1 つの出し手（会社・ブランド・作者）からの事例は 2 件まで。出し手の規模・地域・媒体や、見つけた場所が 1 種類に偏ったら別の種類を足し、足せなければ偏りとして書いてある。範囲として 1 種類に決めた軸は除く。
-- 時期は、そのデザインが世に出た時期。少しずつ書き換えられるデザインでは、見た構成が初めてそろった時期で、文言や色だけの書き換えは数えない。時期を確かめられない事例や部分は、傾向には使い、トレンドには使わない。
-- 対象と図柄の違う物（同じ催しの冊子など）しか見られなかった事例は、件数に数えない。同じ図柄を別の大きさや媒体で見た事例は数え、何で見たかを書く。
-- 型が組み合わせの候補として並んでいる。型ごとに、型の名前、見た事例の番号、何に向くか。型は構成・要素の並べ方・見せる順番・媒体など、組み合わせられる単位で切る。絵や動きを置くことは要素の型にしてよい。色・絵柄・飾りだけの違いは特徴に書き、候補には並べない。
+- For each example, the source (URL, book title, and so on), the date, and where it was found are recorded. Do not use an example whose source cannot be recorded. For an example you knew by name and went to directly, record where it was found as "direct".
+- For each example, write only what you confirmed (structure, elements, copy, color, size, motion, medium). What you confirmed by looking at images or the real thing, what you confirmed by opening the contents (files, code, and so on), and what you only read in text are kept apart. If what the maker intended differs from what the audience sees (for example, part of the display is missing), both are recorded.
+- Each of the three, distinguishing features (what sets this design apart from other kinds of design), overall tendencies, and current trends, is split into facts (with example numbers) and interpretation (generalization).
+  - An overall tendency is a pattern shared by at least half of the examples, with how many of how many examples it was seen in.
+  - Current trends are the patterns that increased and decreased in examples from the last two years compared with earlier ones. Write them only when there are at least 3 examples with confirmed dates both from the last two years and from before, and give the numbers compared. Trends stated in articles or commentary that you have not confirmed with examples are kept apart as unconfirmed statements.
+  - Generalize only when at least 5 examples have been collected. If there are fewer than 8, say that the number is small.
+- At most 2 examples come from one maker (company, brand, or creator). If the makers' size, region, or medium, or the places where examples were found, lean toward one kind, add examples of another kind; if you cannot, record it as a bias. Axes fixed to one kind as part of the scope are excluded.
+- The date is when the design was released. For a design that is revised little by little, it is when the structure you saw first came together; revisions that change only copy or color do not count. Examples or parts whose date cannot be confirmed are used for tendencies but not for trends.
+- An example where you could see only things with a different design from the subject (a booklet for the same event, for example) is not counted. An example where you saw the same design in another size or medium is counted, with a note of what you saw it in.
+- The patterns are laid out as candidates for combination. For each pattern: its name, the numbers of the examples it was seen in, and what it suits. Cut patterns into units that can be combined, such as structure, arrangement of elements, order of presentation, and medium. Placing illustration or motion may be a pattern of elements. Differences only in color, illustration style, or decoration go in the distinguishing features, not in the candidates.
 
-## 返答
+## Reply
 
-上の結果（事例の一覧、特徴・傾向・トレンド、組み合わせの候補）と、残った偏りと確かめられなかったことを入れる。
+Include the result above (the list of examples; the features, tendencies, and trends; the candidates for combination), the bias that remains, and what could not be confirmed.
 
-出どころ: 何を調べて一般化するか（特徴・全体の傾向・現在のトレンド）、principle-originality-in-the-arrangement との関係、結果を形を選ぶときの組み合わせの候補にして techniques にためないことは作者の決定。件数・出し手ごとの上限・時期の区切り、時期の決め方、事実と解釈の分け方、色や飾りを候補から外すことは解釈。2026-12 に、手順の形を結果が満たす条件の形に書き直し、集めるのをやめる条件を外した。これも解釈。
+Source: what to research and generalize (distinguishing features, overall tendencies, current trends), the relation to principle-originality-in-the-arrangement, and making the result candidates for combination when choosing a form rather than saving it to techniques, are the author's decisions. The counts, the cap per maker, the date boundary, how dates are decided, how facts and interpretation are split, and leaving color and decoration out of the candidates are interpretation. In 2026-12, the steps were rewritten as conditions the result must meet, and the condition for when to stop collecting was removed. This is also interpretation.
