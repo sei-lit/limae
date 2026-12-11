@@ -1,0 +1,20 @@
+{
+  "name": "limae",
+  "owner": {
+    "name": "sei-lit"
+  },
+  "metadata": {
+    "description": "Design principles and expression techniques for agents, shaped like pstack.",
+    "version": "0.13.0"
+  },
+  "plugins": [
+    {
+      "name": "limae",
+      "source": "./",
+      "description": "design-mode entry skill that gives the goal, where order matters and why, and completion criteria (including a render check) instead of a fixed process, ten principle skills, a techniques/ library with an add-technique skill, a research-existing-designs skill that generalizes existing designs into patterns to combine, and a worker.md hand-off. Connects to pstack by skill name when pstack is installed.",
+      "version": "0.13.0",
+      "category": "design",
+      "tags": ["design", "ui", "principles", "pstack"]
+    }
+  ]
+}
