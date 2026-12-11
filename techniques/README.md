@@ -1,13 +1,13 @@
-# 表現手法
+# Expression techniques
 
-design-mode で表現を置くときに引く索引。1 手法 1 ファイル。「使うとき」が今の目的と状態に合うものを選び、そのファイルを全文読む。合うものが無ければ、引かずに進む。
+An index to draw on when placing expression in design-mode. One technique per file. Pick the ones whose "When to use" matches the purpose at hand and the state you want people to reach, and read that file in full. If none matches, continue without one.
 
-手法を足すときは `/limae:add-technique` を使う。ファイルの項目は、使うとき / 手法 / 出どころ の 3 つ。特定のプロダクト・施策・画面の話は書かず、どの画面にも当てはまる言い方で書く。
+To add a technique, use `/limae:add-technique`. Each file has three items: When to use / Technique / Source. Do not write about a specific product, initiative, or screen; write it so that it applies to any screen.
 
-- [pitch-surface-custom-look](pitch-surface-custom-look.md) — 訴求の UI（帯、ポップアップ）に目を留めてほしいのに、既存の部品だけで組むと目立たないとき。
-- [one-filled-primary-action](one-filled-primary-action.md) — 次にする操作を迷わず選んでほしいのに、操作の部品が同じ強さで並んでいて、主な操作が見分けにくいとき。
-- [arrange-in-the-order-of-use](arrange-in-the-order-of-use.md) — 内容を確かめてから操作してほしいのに、情報と操作が読む順や手順の向きと逆に並んでいるとき。
-- [choices-name-the-outcome](choices-name-the-outcome.md) — 選ぶ前に何が起きるかを分かってほしいのに、問いが長い説明の文で、答えが「はい / いいえ」になっているとき。
-- [one-action-per-step](one-action-per-step.md) — 手順の途中で迷わず進んでほしいのに、先の手順の操作まで 1 つの画面にまとめて書いているとき。
-- [drop-redundant-instructions](drop-redundant-instructions.md) — 説明を読まずに操作してほしいのに、ボタンや見出しで分かることを説明の文でもう一度書いているとき。
-- [motion-explains-the-change](motion-explains-the-change.md) — 操作で画面がどう変わったかを分かってほしくて、UI に動き（出る・消える・開く・閉じる・押す・投げる）を付けるとき。長さ・緩急・バネ・慣性の値もここにある。
+- [pitch-surface-custom-look](pitch-surface-custom-look.md) — When you want people to notice promotional UI (banners, pop-ups), but building it only from existing components does not make it stand out.
+- [one-filled-primary-action](one-filled-primary-action.md) — When you want people to choose the next action without hesitating, but the action components sit side by side with equal weight and the main action is hard to tell apart.
+- [arrange-in-the-order-of-use](arrange-in-the-order-of-use.md) — When you want people to check the content before acting, but information and actions are arranged against the reading order or the direction of the steps.
+- [choices-name-the-outcome](choices-name-the-outcome.md) — When you want people to know what will happen before they choose, but the question is a long explanatory sentence and the answers are "Yes / No".
+- [one-action-per-step](one-action-per-step.md) — When you want people to move through the steps without getting lost, but one screen also describes the actions for later steps.
+- [drop-redundant-instructions](drop-redundant-instructions.md) — When you want people to act without reading instructions, but explanatory text repeats what the buttons and headings already make clear.
+- [motion-explains-the-change](motion-explains-the-change.md) — When you want people to understand how the screen changed after an action, and you add motion to the UI (appearing, disappearing, opening, closing, pressing, flinging). The values for duration, easing, springs, and inertia are here too.

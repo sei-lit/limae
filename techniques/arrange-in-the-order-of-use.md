@@ -1,8 +1,8 @@
 # arrange-in-the-order-of-use
 
-- 使うとき: 使う人に、内容を確かめてから操作してほしいとき。情報と操作が、読む順や手順の進む向きと逆に並んでいるとき。
-- 手法: 画面の要素を、使う人が見て、確かめて、操作する順に並べる。
-  - 確かめる情報（内容、数、金額など）を先に、操作をそのあとに置く。上から読む画面なら、情報を上、操作を下にする。
-  - 左から右に読む言語の画面では、戻る・取り消す操作を左に、先へ進む操作を右に置き、手順の進む向きと操作の並びを合わせる。
-  - 同じ並びを、ほかの画面でも使う（principle-discover-predict-learn の「学習できる」）。
-- 出どころ: スライド「『いいUI』とは？」の改善例の言い換え。情報を操作の前に置くこと、先へ進む操作を右に置くことはスライドの改善例から。左から右に読む言語に限ることは解釈で、作者は未確認。
+- When to use: when you want people to check the content before they act. When information and actions are arranged against the reading order or the direction in which the steps proceed.
+- Technique: arrange the elements of the screen in the order in which people look, check, and act.
+  - Put the information to check (content, quantities, amounts, and so on) first, and the actions after it. On a screen read from top to bottom, put the information above and the actions below.
+  - On screens in left-to-right languages, put going back and canceling on the left and moving forward on the right, so that the order of the actions matches the direction of the steps.
+  - Use the same arrangement on other screens too ("Learnable" in principle-discover-predict-learn).
+- Source: restated from an improvement example in the slides "『いいUI』とは？". Putting information before actions, and putting the forward action on the right, come from the slides' improvement example. Limiting it to left-to-right languages is interpretation, and the author has not confirmed it.
