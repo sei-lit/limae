@@ -1,6 +1,6 @@
 # Checking with norma
 
-[norma](https://github.com/sei-lit/norma) is a separate tool that reads source code and reports on the design rules a machine can decide. It enforces two things: the minimum that breaks a design in any project when violated (`layer` is `universal`; text that is too small, for example), and the project's design system (`layer` is `project`; colors, spacing, corner radii, and fonts outside the tokens). It does not judge whether the design looks good, so it does not replace checking by rendering. limae only calls this tool and holds none of the rules themselves.
+[norma](https://github.com/sei-lit/norma) is a separate tool that reads source code and reports on the design rules a machine can decide. It enforces two things: the minimum rules whose violation breaks a design in any project (`layer` is `universal`; text that is too small, for example), and the project's design system (`layer` is `project`; colors, spacing, corner radii, and fonts outside the tokens). It does not judge whether the design looks good, so it does not replace checking by rendering. limae only calls this tool and holds none of the rules themselves.
 
 ## When to run it
 
