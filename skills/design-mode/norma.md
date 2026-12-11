@@ -1,22 +1,22 @@
-# norma で確かめる
+# Checking with norma
 
-[norma](https://github.com/sei-lit/norma) は、デザインの決まりのうち機械で決められるものを、ソースから読んで報告する別のツール。守るのは 2 つ。どのプロジェクトでも、破るとデザインが壊れる最低限（`layer` が `universal`。小さすぎる文字など）と、そのプロジェクトのデザインシステム（`layer` が `project`。トークンの外の色・余白・角丸・フォント）。見た目が良いかは判断しないので、描画して確かめることの代わりにはならない。limae はこのツールを呼ぶだけで、決まりの中身は持たない。
+[norma](https://github.com/sei-lit/norma) is a separate tool that reads source code and reports on the design rules a machine can decide. It enforces two things: the minimum that breaks a design in any project when violated (`layer` is `universal`; text that is too small, for example), and the project's design system (`layer` is `project`; colors, spacing, corner radii, and fonts outside the tokens). It does not judge whether the design looks good, so it does not replace checking by rendering. limae only calls this tool and holds none of the rules themselves.
 
-## いつ走らせるか
+## When to run it
 
-Swift のソースがあるプロジェクトで画面のコードを書いたか直したら、完了を報告する前に `norma <プロジェクトのルート> --format json` を走らせる。今は SwiftUI（と UIKit・AppKit）のソースしか読まないので、Swift のソースが無いプロジェクトでは走らせない。
+In a project with Swift source, after writing or changing screen code and before reporting the work as done, run `norma <project-root> --format json`. It currently reads only SwiftUI (and UIKit and AppKit) source, so do not run it in a project without Swift source.
 
-- `norma` が PATH に無ければ、入っていないので確かめていないことと入れ方（norma の clone で `make install`）を 1 行書いて、デザインの作業は続ける。ツールが無いことで作業を止めない。
-- プロジェクトに `norma.json` が無ければ、どのプロジェクトでも守る決まりだけが走る（JSON の `configFile` が `null`）。トークンを定義したファイルがあるなら、そこから `norma.json` の案を作って依頼者に見せ、承認されてから置く。設定はそのプロジェクトのデザインシステムを決める側のものなので、黙って書かない。
+- If `norma` is not on the PATH, write one line saying that it is not installed so nothing was checked, and how to install it (`make install` in a clone of norma), then continue the design work. Do not stop the work because the tool is missing.
+- If the project has no `norma.json`, only the rules that apply to every project run (`configFile` in the JSON is `null`). If there is a file that defines tokens, draft a `norma.json` from it, show the draft to the requester, and add it only after approval. The config belongs to whoever decides the project's design system, so do not write it without asking.
 
-## 結果の扱い
+## Handling the result
 
-- 終了ステータス 2 は、走らなかったということ（引数や設定の誤り、トークンのファイルが無いなど）。stdout は読まず、stderr を依頼者に見せる。通ったことにはしない。
-- 0 と 1 のときは JSON を読む。何をするかは `rule`・`layer`・`severity` で決め、`message`・`allowed`・`fix` の文から意味を読み取らない。文は人が読むためのもので、言い回しが変わる。`severity` の `error` は必ず守る決まり、`warning` は理由があれば外してよい決まり。どちらの強さにするかはプロジェクトの設定が決める。
-- `notEvaluated` に載っている決まりは、確かめていない。違反が無くても通ったとは書かず、評価不可として `rule` と `reason` を返答に書く。`reason` が `no-source-files` なら、何も確かめていない（`passed` は `true` のまま）。
-- `severity` が `error` の違反は、`file`・`line`・`column` の箇所を `fix` が名指しするトークンに直し、もう一度走らせる。直して走らせるのは 2 回まで。2 回で `passed` が `true` にならなければ、残った違反を返答に並べて止める。決まりに合わせるために何度も直すと、決めた表現を崩しやすい。
-- 決めた表現にトークンに無い値が要るときは、トークンを足すかどうかは依頼者が決めることなので、自分では足さず、返答に案として書く。
-- `warning` は返答に並べるだけで、直すために繰り返さない。
-- 抑止のコメント（`norma-disable-next-line` など）は自分では足さない。抑止には理由が要り、その理由を決めるのは人。要ると思ったら、箇所と理由の案を返答に書く。
+- Exit status 2 means norma did not run (wrong arguments or config, a missing token file, and so on). Do not read stdout; show stderr to the requester. Do not treat it as passed.
+- For 0 and 1, read the JSON. Decide what to do from `rule`, `layer`, and `severity`; do not read meaning from the text of `message`, `allowed`, or `fix`. That text is for people, and its wording changes. A `severity` of `error` means a rule that must be followed; `warning` means a rule you may depart from when there is a reason. The project's config decides which strength each rule has.
+- Rules listed in `notEvaluated` were not checked. Even with no violations, do not write that they passed; report them in the reply as not evaluated, with their `rule` and `reason`. If `reason` is `no-source-files`, nothing was checked (`passed` stays `true`).
+- For a violation whose `severity` is `error`, change the code at `file`, `line`, and `column` to the token that `fix` names, and run norma again. Fix and rerun at most two times. If `passed` is not `true` after two times, list the remaining violations in the reply and stop. Fixing again and again to fit the rules tends to break the decided expression.
+- If the decided expression needs a value that is not a token, whether to add a token is the requester's decision. Do not add it yourself; write it as a proposal in the reply.
+- Only list `warning` violations in the reply; do not repeat runs to fix them.
+- Do not add suppression comments (`norma-disable-next-line` and so on) yourself. A suppression needs a reason, and a person decides that reason. If you think one is needed, write the location and a proposed reason in the reply.
 
-返答には、走らせたか（走らせなかったなら理由）、使った設定（`configFile`）、最初と最後の error と warning の数、直した箇所、残った違反、評価不可だった決まり、最後の `passed` を書く。
+In the reply, write whether you ran norma (and why not, if you did not), the config used (`configFile`), the numbers of errors and warnings on the first and last runs, what you fixed, the remaining violations, the rules that were not evaluated, and the final `passed`.

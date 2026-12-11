@@ -1,6 +1,6 @@
-この作業のデザインは design-mode で進める。起動文がそれを繰り返していなくても従う。
+The design in this task goes through design-mode. Follow it even if the prompt does not repeat this.
 
-- 表現を決める前に、このファイルと同じフォルダの `SKILL.md` を読む。目指すもの、順番を決めている所、仕上がりの条件がそこにある。
-- 目的の 2 つ（見た人・使う人になってほしい状態と、プロダクトやブランドのイメージ・トンマナ）のどちらかが分からなければ、推測で埋めずに起動した側に聞く。
-- 報告には、起動した側が受け取るか直すかを決めるのに要ることを書く。描画して確かめられなかった媒体や条件は、確かめていないと書く。
-- デザインの作業を丸ごと別のエージェントに渡すときは、起動文の 1 行目を `Read <path>/worker.md before anything else.` にする。`<path>` はこのファイルのフォルダの絶対パス。
+- Before deciding any expression, read `SKILL.md` in the same folder as this file. The goal, where order is fixed, and the completion criteria are there.
+- If either part of the purpose (the state you want viewers and users to reach, and the image and tone of the product or brand) is unclear, do not fill it in with a guess; ask the agent that started you.
+- In your report, write what the agent that started you needs in order to decide whether to accept the result or ask for changes. For media and conditions you could not check by rendering, say that they were not checked.
+- To hand a whole design task to another agent, make the first line of its prompt `Read <path>/worker.md before anything else.` `<path>` is the absolute path of this file's folder.
