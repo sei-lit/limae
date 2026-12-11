@@ -1,24 +1,24 @@
 ---
 name: principle-discover-predict-learn
-description: UI（人が見て操作する画面や部品）の表現を決めるときに当てはめる。操作ごとに、発見できる・予測できる・学習できるの 3 つで確かめる。操作の無いデザインには当てはめない。
+description: Apply when deciding the expression of a UI (screens and components that people look at and operate). Check each interaction on three points, discoverable, predictable, and learnable. Do not apply to designs without interaction.
 disable-model-invocation: true
 ---
 
 # Discover, Predict, Learn
 
-UI は、使う人が説明を読まずに操作できるようにする。表現を決めたら、操作ごとに次の 3 つで確かめる。
+Make a UI something people can operate without reading instructions. Once the expression is decided, check each interaction on these three points.
 
-- 発見できる: 画面を見た人が、何をすればよいかを一目で分かる。主な操作を、ほかの操作と見分けられる。
-- 予測できる: 押す前に、押すと何が起きるかを想像できる。ボタンの文言やアイコンが、押したあとに起きることを表している。
-- 学習できる: 一度使えば、次から説明なしで使える。同じ種類の操作は、どの画面でも同じ並び・同じ見た目にする。
-- 次のどれかが画面に見えたら、満たしていない。
-  - 発見できない: 最初に見る所が決まらない（同じ大きさ・強さのものが並ぶ）。主な操作とほかの操作が同じ見た目をしている。操作できる所が、操作できない飾りと見分けられない。
-  - 予測できない: ボタンの文言が「はい」「OK」「次へ」だけで、押すと何が起きるかが文言から分からない。取り消せない操作なのに、取り消せないことが押す前に見えない。アイコンだけのボタンで、そのアイコンに決まった意味が無い。
-  - 学習できない: 同じ種類の操作が、画面によって置き場所・並び・見た目が違う。
-- 3 つのどれかを満たさない表現は、満たすまで直す。説明の文を足して補わない。
-- 直すときの手法は `../../techniques/README.md` の索引から引く。発見できるは one-filled-primary-action と one-action-per-step、予測できるは choices-name-the-outcome、学習できるは arrange-in-the-order-of-use、説明の文を減らすのは drop-redundant-instructions。
-- 操作の無いデザイン（紙、動画、店頭の掲示、絵だけの告知など）には当てはめない。
-- 重なる確かめ方は、そちらを使う。要素ごとの役割は principle-justify-every-element、何ができるかを想像できるかは principle-no-forced-novelty、慣れた操作の形を変えないことは principle-originality-in-the-arrangement。
-- 3 つを満たしても、機能として良くなっただけで、いい UI かはまだ分からない。残りの価値とブランドは principle-function-before-value-and-brand で確かめる。
+- Discoverable: people who look at the screen can tell at a glance what to do. The main action can be told apart from the other actions.
+- Predictable: before pressing, people can imagine what will happen. Button copy and icons describe what happens after pressing.
+- Learnable: after using it once, people can use it next time without instructions. Interactions of the same kind have the same order and the same look on every screen.
+- If you see any of the following on screen, the point is not met.
+  - Not discoverable: there is no clear place to look first (things of the same size and weight sit side by side). The main action looks the same as the other actions. Things you can operate cannot be told apart from decoration you cannot.
+  - Not predictable: a button says only "Yes", "OK", or "Next", and its copy does not tell what pressing it will do. An action cannot be undone, but that is not visible before pressing. An icon-only button uses an icon with no established meaning.
+  - Not learnable: interactions of the same kind differ in placement, order, or look from screen to screen.
+- Fix any expression that fails one of the three until it passes. Do not make up for it by adding explanatory text.
+- Look up techniques for the fix in the index at `../../techniques/README.md`. For discoverable, one-filled-primary-action and one-action-per-step; for predictable, choices-name-the-outcome; for learnable, arrange-in-the-order-of-use; for reducing explanatory text, drop-redundant-instructions.
+- Do not apply this to designs without interaction (print, video, in-store signs, picture-only announcements, and so on).
+- Where checks overlap, use the other one. The role of each element is principle-justify-every-element; whether people can imagine what they can do is principle-no-forced-novelty; keeping familiar forms of interaction is principle-originality-in-the-arrangement.
+- Meeting all three only makes the UI better as a function; it does not yet tell you whether the UI is good. Check the remaining value and brand with principle-function-before-value-and-brand.
 
-出どころ: スライド「『いいUI』とは？」の言い換え。3 つの原則とその意味、満たしても機能として良くなっただけという点はスライドから。スライドは 3 つの原則を、別の人の定義として引いている。主な操作を見分けられること、押したあとに起きることを表す文言、同じ種類の操作をそろえること、説明の文で補わないことは、スライドの改善例を一般の言い方にした解釈。画面に見えたら満たしていない、という形の書き方は、「AIが迷わず読めるデザインドキュメントの作り方」（https://note.com/nakaj1_man/n/nfb0ab51c0f7a ）の「何が見えたら NG か」を書く、という考えに沿った解釈で、中身はこちらで書いた。UI だけに当てはめる範囲と、既存の principle との対応も解釈で、作者は未確認。
+Source: restated from the slides "『いいUI』とは？". The three principles and their meanings, and the point that meeting them only makes the UI better as a function, come from the slides. The slides cite the three principles as someone else's definitions. Being able to tell the main action apart, copy that describes what happens after pressing, keeping interactions of the same kind consistent, and not making up for problems with explanatory text are interpretation that generalizes the slides' improvement examples. Writing it as "if you see this on screen, the point is not met" is interpretation that follows the idea in "AIが迷わず読めるデザインドキュメントの作り方" (https://note.com/nakaj1_man/n/nfb0ab51c0f7a ) of writing down "what you can see that means NG"; the content was written here. Applying it only to UI, and the mapping to the existing principles, are also interpretation, and the author has not confirmed them.

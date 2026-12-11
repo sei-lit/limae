@@ -1,17 +1,17 @@
 ---
 name: principle-pair-theme-and-mechanic
-description: 機能や施策の題材と、その操作や動きを決めるときに当てはめる。片方が決まっていれば、もう片方を問いで探し、題材と仕組みが互いの理由になる組み合わせを選ぶ。
+description: Apply when deciding the theme of a feature or initiative and its interaction or motion. If one of the two is already decided, look for the other by asking questions, and choose a pair in which the theme and the mechanic give each other a reason.
 disable-model-invocation: true
 ---
 
 # Pair Theme and Mechanic
 
-「題材」はその機能や施策が扱うもの、「仕組み」はその操作や動き。2 つを別々に決めて足すのではなく、互いが理由になる組み合わせを選ぶ。
+The "theme" is what the feature or initiative deals with, and the "mechanic" is its interaction or motion. Do not decide the two separately and then add them together; choose a pair in which each gives the other a reason.
 
-- 題材が先にあるとき: 「この題材だからできる見せ方・操作は何か」と問う。
-- 仕組みが先にあるとき: 「この仕組みが一番伝わる題材・たとえは何か」と問う。
-- 題材の性質が仕組みの働きを変える、という対応が多い案を選ぶ。対応が多いほど、ほかで真似しにくい。
-- 少ない仕様で、利用者の不満を複数同時に解く案を探す。
-- ほかのサービスの画面の真似から始めない。手を入れるほど元の画面に近づく。
+- When the theme comes first, ask: "What presentation or interaction is possible because of this theme?"
+- When the mechanic comes first, ask: "What theme or metaphor gets this mechanic across best?"
+- Choose the option with the most correspondences in which a property of the theme changes how the mechanic works. The more correspondences there are, the harder the option is for others to copy.
+- Look for an option that solves several of the user's frustrations at once with few specifications.
+- Do not start by copying another service's screen. The more you work on it, the closer it gets to the original screen.
 
-出どころ: 講演の言い換え（https://gamemakers.jp/article/2026_12_02_152567/ ）。題材・仕組みへの読み替えは解釈で、作者は未確認。
+Source: restated from the talk (https://gamemakers.jp/article/2026_12_02_152567/ ). Reading it in terms of theme and mechanic is interpretation, and the author has not confirmed it.

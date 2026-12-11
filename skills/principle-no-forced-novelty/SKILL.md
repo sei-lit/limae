@@ -1,17 +1,17 @@
 ---
 name: principle-no-forced-novelty
-description: 強い言葉・目立つ飾り・意外な組み合わせで目を引こうとしているときに当てはめる。その題材である意味が無いもの、見た人が何ができるかを想像できないものは外す。
+description: Apply when trying to catch the eye with strong words, eye-catching decoration, or surprising combinations. Remove anything that has no reason to belong to the theme, and anything that does not let viewers imagine what they can do.
 disable-model-invocation: true
 ---
 
 # No Forced Novelty
 
-目を引くために強い言葉や飾りを並べない。並べただけの案は、何ができるのかが伝わらず、その言葉である意味も無い。
+Do not line up strong words or decoration to catch the eye. An idea that only lines them up does not tell people what they can do, and the words have no reason to be those words.
 
-- 飾りや言葉ごとに、その題材である意味があるかを確かめる。
-- 見た人が、それを見て何ができるかを想像できるかを確かめる。できなければ、何ができるかが分かる組み合わせに直す。
-- 誰にでも向けるより、特定の好みを持つ人が選ぶ理由になる形にする。
-- 確かめ方は principle-justify-every-element と同じ。役割を 1 文で言えない飾りや言葉は外す。
-- 次のものが見えたら、当てはまっている。題材を別のものに入れ替えても、そのまま使える飾りや言葉（ほかのサービスの名前に変えても通る見出し）。「すごい」「新しい」「今だけ」のような、何ができるかを言わない強い言葉が、見出しの一番大きな文字になっている。目を引く飾りの近くに、それで何ができるかを書いた文や操作が無い。
+- For each decoration or word, check whether it has a reason to belong to this theme.
+- Check whether viewers can imagine what they can do from seeing it. If they cannot, change it to a combination that shows what they can do.
+- Rather than aiming at everyone, give it a form that people with a particular taste have a reason to choose.
+- Check it the same way as principle-justify-every-element. Remove any decoration or word whose role you cannot state in one sentence.
+- If you see the following, this principle applies. Decoration or words that would still work if the theme were swapped for something else (a heading that still works with another service's name in it). Strong words that do not say what people can do, such as "amazing", "new", or "limited time", set as the largest text of a heading. Eye-catching decoration with no text or control nearby that says what it lets people do.
 
-出どころ: 講演の言い換え（https://gamemakers.jp/article/2026_12_02_152567/ ）。UI への読み替えと、必然性の確かめ方との対応、見えたら当てはまっているものの中身は解釈で、作者は未確認。
+Source: restated from the talk (https://gamemakers.jp/article/2026_12_02_152567/ ). Reading it as applying to UI, the link to the way of checking that each element is needed, and the list of what shows the principle applies are interpretation, and the author has not confirmed them.
