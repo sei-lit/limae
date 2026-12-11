@@ -7,5 +7,6 @@
   },
   "homepage": "https://github.com/sei-lit/limae",
   "repository": "https://github.com/sei-lit/limae",
+  "license": "MIT",
   "keywords": ["design", "ui", "principles", "pstack"]
 }
