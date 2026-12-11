@@ -1,6 +1,6 @@
 {
   "name": "limae",
-  "version": "0.13.0",
+  "version": "0.14.0",
   "description": "Design principles for agents, shaped like pstack: a design-mode entry skill that gives the agent the goal (expression worked back from purpose: the state the viewer should reach and the image and tone the product or brand aims for), the few places where order matters and why (purpose first, see the range before choosing a form, check after placing), and completion criteria (no element that can go without losing the purpose, rendered and checked by eye in the real medium and conditions, function before value and brand for UI, no invented facts), leaving the method to the agent, one rule per principle skill, a techniques/ library of expression methods, a research skill that collects existing designs and generalizes them into patterns to combine at the form stage, and a worker.md hand-off. Asks the agent to derive every expression from the purpose and to place originality in the arrangement of existing patterns, not in decoration.",
   "author": {
     "name": "sei-lit"

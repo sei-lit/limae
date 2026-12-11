@@ -1,29 +1,30 @@
 ---
 name: add-technique
-description: デザインの作業のあとに、使った表現とそれが効いた目的を techniques/ に 1 件足し、PR にする。同じ手法が既にあれば足さない。/limae:add-technique、「この表現を手法としてためて」の要求時に使う。
+description: After design work, add one entry to techniques/ for an expression you used and the purpose it worked for, and open a PR. If the same technique already exists, do not add it. Use on /limae:add-technique, or when asked to "save this expression as a technique".
 disable-model-invocation: true
 ---
 
 # Add Technique
 
-作業で使った表現を、次のデザインで design-mode が表現を置くときに引けるように、`techniques/` に 1 件ためる。
+Save one expression used in the work to `techniques/`, so that design-mode can draw on it when placing expression in the next design.
 
-## 手順
+## Steps
 
-1. 足す表現を 1 つ決める。この会話から、表現と、それが効いた目的と形を拾う。どの表現を足すか、効いたかどうかが会話から分からなければ、利用者に聞く。
-2. 作業する場所を決める。プラグインのインストール先は cache の写しで、編集しても PR にできない。`.claude-plugin/plugin.json` の `repository` のリポジトリの clone で作業する。手元に clone が無ければ、利用者に場所を聞くか `gh repo clone` で取る。main を最新にして、`technique/<name>` のブランチを切る。
-3. `techniques/README.md` の索引を読み、同じ手法があるか確かめる。「使うとき」の目的・状態と「手法」がどちらも同じなら、同じ手法とみなす。
-   - 同じ手法がある → 足さずに、そう利用者に伝えて終える。
-   - 無い → 4 に進む。
-4. `techniques/<name>.md` を作る。`<name>` は英語の kebab-case で、手法の中身が分かる名前にする。既存のファイル（例: `techniques/pitch-surface-custom-look.md`）と同じ 3 項目で書く。
-   - 使うとき: 見た人・使う人にどういう状態になってほしいときか、と、そのときの状況。
-   - 手法: 何をどうするか。何をしないかも書く。
-   - 出どころ: 作者の指摘・作例なら、そう書く。エージェントや利用者が考えて決めた所は「解釈」と書く。
-5. 索引の `techniques/README.md` に、`- [<name>](<name>.md) — <使うとき>` の 1 行を足す。
-6. 会社名・プロダクト名・人の名前・社内のリンク・手元のパスを入れない。特定の施策や画面の話（その画面の文言、日時、色の指定など）も書かず、どの画面にも当てはまる言い方に直す。一般の言い方にできない手法は足さずに、そう利用者に伝える。足したファイルと索引を grep して確かめる。
-7. コミットして push し、`gh pr create` で main に向けた PR を作る。本文に、足した手法の名前と、効いた目的を書く。マージはしない。
+1. Decide on one expression to add. From this conversation, pick up the expression and the purpose and form it worked for. If the conversation does not make clear which expression to add or whether it worked, ask the user.
+2. Decide where to work. The plugin's install location is a cached copy, and edits there cannot become a PR. Work in a clone of the repository named in `repository` in `.claude-plugin/plugin.json`. If there is no local clone, ask the user where it is or get one with `gh repo clone`. Update main to the latest and create a `technique/<name>` branch.
+3. Read the index in `techniques/README.md` and check whether the same technique exists. If both the purpose and state in "When to use" and the "Technique" are the same, treat it as the same technique.
+   - The same technique exists → do not add it; tell the user so and finish.
+   - It does not exist → go to step 4.
+4. Create `techniques/<name>.md` in English. `<name>` is English kebab case and says what the technique does. Write it with the same three items as the existing files (for example, `techniques/pitch-surface-custom-look.md`).
+   - When to use: what state you want viewers and users to reach, and the situation at that time.
+   - Technique: what to do and how. Also say what not to do.
+   - Source: if it is the author's comment or example, say so. Mark anything the agent or the user worked out and decided as "interpretation".
+5. Add one line, `- [<name>](<name>.md) — <When to use>`, to the index in `techniques/README.md`.
+6. Add the Japanese version as well. Write the same content in Japanese to `docs/ja/techniques/<name>.md` (with the item names 使うとき / 手法 / 出どころ), and add the matching line in Japanese to `docs/ja/techniques/README.md`. The English file is authoritative; if the two differ, change the Japanese to match the English.
+7. Do not include company names, product names, people's names, internal links, or local paths. Do not write about a specific initiative or screen (its copy, dates, color values, and so on) either; rephrase it so that it applies to any screen. If a technique cannot be put in general terms, do not add it; tell the user so. Grep the added files and the indexes to check.
+8. Commit, push, and open a PR to main with `gh pr create`. In the body, write the name of the technique added and the purpose it worked for. Do not merge.
 
-## 返答に書くこと
+## What to write in the reply
 
-- 足した手法の名前。同じ手法があって足さなかったときは、その手法の名前。
-- PR の URL。
+- The name of the technique added. If you did not add it because the same technique existed, the name of that technique.
+- The URL of the PR.

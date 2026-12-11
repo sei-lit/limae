@@ -2,6 +2,8 @@
 
 [English](README.md) | 日本語
 
+スキルと表現手法の日本語版は [docs/ja/](docs/ja/) にある。英語版が正で、食い違うときは英語版に従う。
+
 エージェントがデザインを組むときの判断の規則と、ためた表現手法を、Claude Code のプラグインにしたもの。表現は目的から逆算した帰結として決め、何となく置いた要素や、飾りだけの独自性を出さないために使う。形は [pstack](https://github.com/cursor/plugins/tree/main/pstack) に合わせている。入口の mode が 1 個、1 個に 1 つの規則を持つ principle が 10 個、表現手法をためる `techniques/` と、手法を足す add-technique、既にあるデザインの事例を集めて型にする research-existing-designs、別のエージェントに渡すための worker.md が 1 個、pstack と一緒に使うための setup が 1 個。
 
 ## 入れ方
