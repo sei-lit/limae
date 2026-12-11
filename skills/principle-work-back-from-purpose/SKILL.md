@@ -1,21 +1,21 @@
 ---
 name: principle-work-back-from-purpose
-description: 画面・告知・資料など、何かのデザインを始めるときに当てはめる。目的 → 形 → 表現の順に逆算し、目的と形のどちらからも出ていない表現は置かない。目的は、見た人・使う人になってほしい状態と、プロダクトやブランドのイメージ・トンマナが目指しているものの 2 つ。
+description: Apply when starting any design, such as a screen, an announcement, or a document. Work back in the order purpose → form → expression, and place no expression that comes from neither the purpose nor the form. The purpose has two parts, the state you want viewers and users to reach and what the image and tone of the product or brand aim for.
 disable-model-invocation: true
 ---
 
 # Work Back from the Purpose
 
-デザインの表現は、目的から逆算した当然の帰結として決める。表現から考え始めない。
+Decide each expression in a design as the natural result of working back from the purpose. Do not start from the expression.
 
-- 目的は次の 2 つ。2 つの間に順番は付けない。
-  - 見た人・使う人に、どういう状態になってほしいか。「帯を作る」のような作るものの名前は目的ではない。
-  - プロダクトやブランドのイメージ・トンマナが、何を目指しているか。
-- 形は、目的に一番合うものを選ぶ。アプリの UI は候補の 1 つで、通知・メール・紙・動画・店頭なども比べる。
-- 表現は、色・文言・配置・部品・飾りのすべて。1 つずつ、目的と形のどちらから出たかを言える状態にする。言えない表現は置かない。
-- 目的の 2 つのどちらかが分からないときは、推測で埋めて形や表現に進まない。
-- 出来上がったものに次のものが見えたら、逆算できていない。どこから出たかを聞かれて「よく使われるから」「きれいだから」としか言えない色・飾り・部品がある。目的の 1 つ目の状態に、一番目立つ所が関係していない。
+- The purpose has these two parts. Neither comes before the other.
+  - The state you want viewers and users to reach. The name of a thing to make, such as "make a banner", is not a purpose.
+  - What the image and tone of the product or brand aim for.
+- Choose the form that fits the purpose best. App UI is one candidate; compare it with notifications, email, print, video, in-store displays, and others.
+- Expression covers color, copy, layout, components, and decoration. For each one, be able to say whether it came from the purpose or from the form. Do not place an expression you cannot account for.
+- If either part of the purpose is unclear, do not fill it in with a guess and move on to form or expression.
+- If you see the following in the finished work, it was not worked back from the purpose. There is a color, decoration, or component whose only answer to "where did this come from?" is "it is common" or "it looks nice." The most prominent part has nothing to do with the first part of the purpose, the state.
 
-作者の見立て: 逆算で決まるのは必要なものまで。残りは幅を出して選ぶ（design-mode の「形を選ぶ前に、幅を見る」）。表現手法をためておくほど、出せる幅が広がる。
+The author's assessment: working back settles only what is necessary. The rest is chosen after laying out a range of options (design-mode's "See the range before choosing a form"). The more expression techniques you collect, the wider the range you can lay out.
 
-出どころ: 作者の考え。作者の見立ての 1 文目と 2 文目は、作者が選んだ文。表現手法の文は、前の見立て（表現手法をどれだけためられるかが残る仕事になる）から残した所を、幅の話に言い換えた解釈。目的と作るものの名前の区別、形の候補の例、見えたら逆算できていないものの中身は解釈。
+Source: the author's view. The first and second sentences of the author's assessment are sentences the author chose. The sentence about expression techniques is interpretation: it restates, in terms of range, what was kept from an earlier assessment (that the work left is how many expression techniques you can collect). The distinction between a purpose and the name of a thing to make, the example forms, and the list of what shows the work was not worked back are interpretation.

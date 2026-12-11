@@ -1,21 +1,21 @@
 ---
 name: principle-function-to-experience
-description: 見た人・使う人になってほしい状態を考えるとき、依頼が機能や作るものの名前で書かれていたら当てはめる。依頼にある機能を、機能 → 便益 → 価値 → 体験 の順に言い換え、体験を状態の文にする。
+description: Apply when working out the state you want viewers and users to reach, if the request is written as features or as the name of a thing to make. Restate each feature in the request in the order function → benefit → value → experience, and turn the experience into a sentence that describes the state.
 disable-model-invocation: true
 ---
 
 # Function to Experience
 
-「〜できる」という機能の名前は、なってほしい状態ではない。依頼にある機能を、使う人の側の言葉に順に言い換え、最後の行を状態の文にする。
+A feature name of the form "lets you do X" is not the state you want people to reach. Restate each feature in the request step by step in the user's terms, and make the last line a sentence that describes the state.
 
-- 次の 4 つを、この順に言い換える。
-  - 機能: 作るもので何ができるか。
-  - 便益: それで、使う人の何が楽になるか、何を避けられるか。
-  - 価値: それで、使う人の気持ちや状況がどう良く変わるか。
-  - 体験: それが続いた結果、使う人がどういう状態でいられるか。
-- 体験を、目的の 1 つ目（なってほしい状態）の文にする。
-- それぞれ、前のものから言えることだけにする。前とつながらなければ言い換え直す。
-- 言い換えは、依頼にある材料を状態の文にするための手がかりで、分からない目的を埋める手段ではない。価値か体験が依頼から言えないときは、推測で埋めず、言えなかった所を問いにして依頼者に聞く。
-- 依頼に機能や作るものの名前が無く、状態が既に書かれているときは、当てはめない。
+- Restate in these four steps, in this order.
+  - Function: what the thing you make lets people do.
+  - Benefit: what that makes easier for the user, or what it lets them avoid.
+  - Value: how that changes the user's feelings or situation for the better.
+  - Experience: as that continues, what state the user can be in.
+- Turn the experience into the sentence for the first part of the purpose (the state you want people to reach).
+- Each step may say only what follows from the step before it. If a step does not connect to the one before, restate it again.
+- Restating is a way to turn what is in the request into a sentence about the state, not a way to fill in a purpose you do not know. If the request does not let you state the value or the experience, do not fill it in with a guess. Turn what you could not state into questions and ask the requester.
+- If the request has no feature or name of a thing to make, and already states the state, do not apply this.
 
-出どころ: スライド「『いいUI』とは？」の言い換え。機能 → 便益 → 価値 → 体験 の順に言い換えることはスライドから。4 つの語の定義（スライドは例だけで示している）、体験を目的の状態の文にすること、言えない所を問いにすることは解釈で、作者は未確認。
+Source: restated from the slides "『いいUI』とは？". Restating in the order function → benefit → value → experience comes from the slides. The definitions of the four terms (the slides show them only by example), turning the experience into the sentence for the state in the purpose, and turning what cannot be stated into questions are interpretation, and the author has not confirmed them.

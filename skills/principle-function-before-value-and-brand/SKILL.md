@@ -1,21 +1,21 @@
 ---
 name: principle-function-before-value-and-brand
-description: UI の表現を決めたあと、仕上げるときに当てはめる。機能（ストレスなく使えるか）→ 価値（使う人に良い変化が起きるか）→ ブランド（そのサービスらしいか）の順に確かめる。機能を満たしてから、価値とブランドを良くする。
+description: Apply after deciding the expression of a UI, when finishing it. Check in this order, function (can people use it without stress?) → value (does it bring a good change for the user?) → brand (does it feel like this service?). Meet function first, then improve value and brand.
 disable-model-invocation: true
 ---
 
 # Function Before Value and Brand
 
-いい UI かどうかは、次の 3 つの問いをこの順に確かめる。
+To tell whether a UI is good, check these three questions in this order.
 
-- 機能: ストレスなく使えるか。principle-discover-predict-learn で確かめる。
-- 価値: 使う人に良い変化が起きるか。目的の 1 つ目の、なってほしい状態に近づくかで確かめる。
-- ブランド: そのサービスらしいか。目的の 2 つ目の、イメージ・トンマナに合うかで確かめる。
-- 次のものが画面に見えたら、その段は通っていない。
-  - 価値: 画面を見ても、なってほしい状態に近づく所（使う人が得るもの、減る手間、安心できる理由）が見つからない。一番目立つ所が、使う人ではなく作り手の都合（告知、宣伝、内部の呼び名）になっている。
-  - ブランド: 目的の 2 つ目に書いたイメージ・トンマナと逆のものが見える（落ち着いた、が目的なのに、強い色や大きな動きが目に入る、など）。
-- 機能を満たさないうちは、価値とブランドの確かめに進まない。先に機能を直す。
-- 機能を満たしただけでは、機能として良くなっただけで、いい UI かはまだ分からない。価値とブランドを確かめるまで、仕上がったとしない。
-- ここでの「機能」は使えるかどうかの問いで、principle-function-to-experience の「機能」（何ができるか）とは別の意味。「価値」は両方で同じ意味。
+- Function: can people use it without stress? Check with principle-discover-predict-learn.
+- Value: does it bring a good change for the user? Check whether it moves the user toward the first part of the purpose, the state you want them to reach.
+- Brand: does it feel like this service? Check whether it fits the second part of the purpose, the image and tone.
+- If you see the following on screen, that stage has not passed.
+  - Value: looking at the screen, you cannot find anything that moves the user toward the state (what the user gains, effort they save, a reason to feel at ease). The most prominent part serves the maker's needs (announcements, advertising, internal names) instead of the user's.
+  - Brand: you see something opposite to the image and tone written as the second part of the purpose (for example, the purpose says calm, but strong colors or large motion catch the eye).
+- Until function is met, do not move on to checking value and brand. Fix function first.
+- Meeting function only improves the UI's function; it does not yet tell you whether the UI is good. Do not treat the UI as finished until value and brand are checked.
+- "Function" here is the question of whether the UI can be used. It means something different from "function" in principle-function-to-experience (what the thing lets people do). "Value" means the same in both.
 
-出どころ: スライド「『いいUI』とは？」の言い換え。3 つの問いと、機能を満たしてから価値とブランドを良くする順番はスライドから。価値を目的のなってほしい状態に、ブランドをイメージ・トンマナに対応させたことは解釈で、作者は未確認。画面に見えたら通っていない、というものの中身も解釈で、作者は未確認。
+Source: restated from the slides "『いいUI』とは？". The three questions, and the order of meeting function before improving value and brand, come from the slides. Mapping value to the state in the purpose, and brand to the image and tone, is interpretation, and the author has not confirmed it. The list of what shows on screen that a stage has not passed is also interpretation, and the author has not confirmed it.

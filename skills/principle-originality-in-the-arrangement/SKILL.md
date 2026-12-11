@@ -1,18 +1,18 @@
 ---
 name: principle-originality-in-the-arrangement
-description: デザインに独自性を出そうとするとき、または色や飾りで他と差をつけようとしているときに当てはめる。独自性は既にある型の組み合わせと組み換えで出し、見た目の飾りでは狙わない。UI では、操作の触り心地でも狙わない。
+description: Apply when trying to make a design original, or when trying to stand out from others with color or decoration. Get originality from combining and rearranging existing patterns, not from visual decoration. In UI, do not aim for it in how interactions feel either.
 disable-model-invocation: true
 ---
 
 # Originality in the Arrangement
 
-独自性が無いと、ほかのもので代わりがきき、完成度や量で比べられる。独自性はゼロから新しく作るものではなく、既にある型の組み合わせや見せ方の変更から出す。
+Without originality, something else can take a design's place, and it gets compared on polish and quantity. Originality is not made from nothing. It comes from combining existing patterns or changing how they are presented.
 
-- 独自性を出す場所は、既にある型の組み合わせと組み換え。
-- 色・飾り・絵で差をつけようとしない。中身がほかと同じなら、見た目を作り込んでも独自性にならない。
-- UI の場合、操作の触り心地は、慣れた形のまま良くする。ここで新しさを狙わない。
-- 見た人が感じる快さや、UI の基本の操作そのものを、新しく作ろうとしない。狙って作れない。
-- 次のものが見えたら、当てはまっている。色・飾り・絵を一般的なものに戻すと、ほかのサービスの画面と見分けがつかない。戻す・閉じる・選ぶなどの基本の操作が、慣れた形（置き場所、見た目、動き）と違う。
-- 組み合わせる型を既にあるデザインの事例から集めるときは、research-existing-designs（`../research-existing-designs/SKILL.md`）の手順を使う。
+- Look for originality in combining and rearranging existing patterns.
+- Do not try to stand out with color, decoration, or illustration. If the content is the same as others', refining the look does not make it original.
+- In UI, improve how interactions feel while keeping their familiar form. Do not aim for novelty there.
+- Do not try to invent the pleasure viewers feel, or the basic UI interactions themselves. These cannot be created by aiming for them.
+- If you see the following, this principle applies. If the color, decoration, and illustration were changed back to common ones, the screen could not be told apart from other services' screens. Basic interactions such as going back, closing, and choosing differ from their familiar form (placement, look, motion).
+- When collecting patterns to combine from examples of existing designs, follow research-existing-designs (`../research-existing-designs/SKILL.md`).
 
-出どころ: 講演の言い換え（https://gamemakers.jp/article/2026_12_02_152567/ ）。UI への読み替えと、見えたら当てはまっているものの中身は解釈で、作者は未確認。
+Source: restated from the talk (https://gamemakers.jp/article/2026_12_02_152567/ ). Reading it as applying to UI, and the list of what shows the principle applies, are interpretation, and the author has not confirmed them.

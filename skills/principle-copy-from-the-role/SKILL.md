@@ -1,17 +1,17 @@
 ---
 name: principle-copy-from-the-role
-description: 見出し・ラベル・説明・ボタンの文言を書くときと、文が長いと言われたときに当てはめる。文言は、その要素の役割の 1 文から逆算して書く。
+description: Apply when writing the copy for headings, labels, descriptions, and buttons, and when told the text is too long. Work the copy back from the one sentence that states the element's role.
 disable-model-invocation: true
 ---
 
 # Copy from the Role
 
-文言は、その要素の役割の 1 文（principle-justify-every-element で確かめたもの）から逆算して書く。
+Work the copy back from the one sentence that states the element's role (the sentence checked with principle-justify-every-element).
 
-- 先に、利用者に一番伝えたいことを 1 つ決める。文言はそれを伝える最短の形にする。
-- 役割の 1 文に関係しない語は削る。
-- 文が長いと言われたら、語を言い換えて縮めるのではなく、役割の 1 文から書き直す。
-- 同じ施策でも、場所の役割が違えば文言を変える。
-- 次のものが見えたら、役割から書けていない。見出しと、その下の説明の 1 文目が、同じことを言い換えている。ボタンの文言が、押したあとに起きることではなく「はい」「OK」になっている。一番伝えたいことが、文の後ろの方か、2 文目以降にある。
+- First, decide the one thing you most want to tell the user. Make the copy the shortest form that tells it.
+- Remove words that do not relate to the role sentence.
+- If told the text is too long, do not shorten it by swapping in other words; rewrite it from the role sentence.
+- Even within the same initiative, change the copy when the role of the place is different.
+- If you see the following, the copy was not written from the role. The first sentence of the description under a heading restates the heading. A button says "Yes" or "OK" instead of what happens after it is pressed. The thing you most want to tell is near the end of a sentence, or in the second sentence or later.
 
-出どころ: 作者の作例と、作者がレビューで受けた「一番何を伝えたいかから逆算する」という指摘。手順の形と、見えたら書けていないものの中身は解釈。
+Source: the author's examples, and a review comment the author received: "work it back from what you most want to tell." The form of the steps and the list of what shows the copy was not written from the role are interpretation.

@@ -1,16 +1,16 @@
 ---
 name: principle-justify-every-element
-description: 画面に要素を置く・残す・足すときに当てはめる。要素ごとに、誰に何をさせるためにあるかを 1 文で言えるか確かめ、言えない要素は置かない。
+description: Apply when placing, keeping, or adding an element on screen. For each element, check that you can say in one sentence whom it is for and what it gets them to do, and do not place an element you cannot.
 disable-model-invocation: true
 ---
 
 # Justify Every Element
 
-UI のすべての要素について、そこにある必然性を説明できるようにする。何となくで置かない。
+Be able to explain why every element of a UI needs to be where it is. Do not place anything without a reason.
 
-- 要素ごとに「誰に、何をさせる（気づかせる・伝える・選ばせる）ためにあるか」を 1 文で言えるか確かめる。
-- 1 文で言えない要素は置かない。既にある要素なら、消す候補にする。
-- 1 つの場所に役割は 1 つ。2 つの役割を持たせたくなったら、場所を分けるか、片方を捨てる。
-- 同じ施策の要素でも、画面が違えば役割が違う。
+- For each element, check that you can say in one sentence "whom it is for, and what it gets them to do (notice, learn, or choose)".
+- Do not place an element you cannot describe in one sentence. If the element already exists, make it a candidate for removal.
+- One place has one role. If you want to give a place two roles, split it into two places or drop one role.
+- Elements of the same initiative have different roles on different screens.
 
-出どころ: 作者の発言と作例。「1 文で書く」という形は解釈。
+Source: the author's remarks and examples. The form "write it in one sentence" is interpretation.
