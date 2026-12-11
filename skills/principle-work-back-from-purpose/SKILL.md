@@ -12,7 +12,7 @@ Decide each expression in a design as the natural result of working back from th
   - The state you want viewers and users to reach. The name of a thing to make, such as "make a banner", is not a purpose.
   - What the image and tone of the product or brand aim for.
 - Choose the form that fits the purpose best. App UI is one candidate; compare it with notifications, email, print, video, in-store displays, and others.
-- Expression means all of color, copy, layout, components, and decoration. For each one, be able to say whether it came from the purpose or from the form. Do not place an expression you cannot account for.
+- Expression covers color, copy, layout, components, and decoration. For each one, be able to say whether it came from the purpose or from the form. Do not place an expression you cannot account for.
 - If either part of the purpose is unclear, do not fill it in with a guess and move on to form or expression.
 - If you see the following in the finished work, it was not worked back from the purpose. There is a color, decoration, or component whose only answer to "where did this come from?" is "it is common" or "it looks nice." The most prominent part has nothing to do with the first part of the purpose, the state.
 
