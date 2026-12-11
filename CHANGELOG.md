@@ -5,12 +5,12 @@
 - Rewrote the skill bodies in English (the 14 SKILL.md files with their frontmatter descriptions, design-mode's `norma.md` and `worker.md`, and the index and techniques in `techniques/`). The English version is authoritative, and Claude Code loads only the English files.
 - Put the Japanese version under `docs/ja/`, with the same structure as `skills/` and `techniques/`. The Japanese version of the English file `X` is `docs/ja/X`. Its content is the same as the English version; where they differ, follow the English version.
 - add-technique now adds a technique in English to `techniques/`, and adds a Japanese version with the same content to `docs/ja/techniques/`.
-- The rule that `/limae:setup` writes is now in English too. If you ran `/limae:setup` before, `~/.claude/rules/limae.md` stays in Japanese. It still works in Japanese, because it reads the same file. To switch it to English, run `/limae:setup` again (it overwrites the same file).
+- The rule that `/limae:setup` writes is now in English too. If you ran `/limae:setup` before, `~/.claude/rules/limae.md` stays in Japanese. The Japanese rule still works, because it reads the same files. To switch it to English, run `/limae:setup` again (it overwrites the same file).
 
 ## 0.13.0
 
 - Changed the tool that design-mode runs to `norma`, the new name of `design-lint`. The command is `norma`, the config file is `norma.json`, and the suppression comments are `norma-disable-next-line` and `norma-disable-line`. The rules for running it are in `skills/design-mode/norma.md` (previously `design-lint.md`).
-- `norma` has no version before 0.2.0, so removed the handling for 0.1.0, which had no `notEvaluated`.
+- Removed the handling for 0.1.0, which had no `notEvaluated`, because `norma` has no version before 0.2.0.
 
 ### Reinstalling
 
