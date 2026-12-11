@@ -20,7 +20,7 @@ Save one expression used in the work to `techniques/`, so that design-mode can d
    - Technique: what to do and how. Also say what not to do.
    - Source: if it is the author's comment or example, say so. Mark anything the agent or the user worked out and decided as "interpretation".
 5. Add one line, `- [<name>](<name>.md) — <When to use>`, to the index in `techniques/README.md`.
-6. Add the Japanese version as well. Write the same content in Japanese to `docs/ja/techniques/<name>.md` (with the item names 使うとき / 手法 / 出どころ), and add the same line to `docs/ja/techniques/README.md`. The English file is authoritative; if the two differ, change the Japanese to match the English.
+6. Add the Japanese version as well. Write the same content in Japanese to `docs/ja/techniques/<name>.md` (with the item names 使うとき / 手法 / 出どころ), and add the matching line in Japanese to `docs/ja/techniques/README.md`. The English file is authoritative; if the two differ, change the Japanese to match the English.
 7. Do not include company names, product names, people's names, internal links, or local paths. Do not write about a specific initiative or screen (its copy, dates, color values, and so on) either; rephrase it so that it applies to any screen. If a technique cannot be put in general terms, do not add it; tell the user so. Grep the added files and the indexes to check.
 8. Commit, push, and open a PR to main with `gh pr create`. In the body, write the name of the technique added and the purpose it worked for. Do not merge.
 

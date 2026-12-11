@@ -14,7 +14,7 @@ Write `~/.claude/rules/limae.md`. Claude Code loads the .md files in `~/.claude/
 2. Write the "Rule content" below to `~/.claude/rules/limae.md` without changing a single character. Do not add frontmatter. If the file exists, overwrite the whole file. Do not write to `CLAUDE.md` or `AGENTS.md`.
 3. Tell the user the following.
    - Where the file was written, and that it takes effect from new sessions.
-   - To remove it, delete `~/.claude/rules/limae.md`. Only disabling the plugin leaves the rule in place.
+   - To remove it, delete `~/.claude/rules/limae.md`. Disabling the plugin does not remove the rule.
    - If `~/.claude/rules/design-stack.md` exists, it is a rule placed under the previous name, so it can be deleted.
 
 ## Rule content
