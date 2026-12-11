@@ -1,9 +1,9 @@
 # one-action-per-step
 
-- 使うとき: 使う人に、手順の途中で迷わず進んでほしいとき。先の手順でする操作まで、1 つの画面の説明にまとめて書いているとき。
-- 手法: 必要な操作を、それが要る時点の画面で伝える。
-  - 1 つの画面では、その時点でする操作だけを示す。先の手順の指示は、その手順の画面に移す。
-  - 「〜の場合は、先に〜してください」のような条件つきの指示が要るなら、先に選ばせ、選んだ結果で次の画面を変える。
-  - 差し込む・置く・かざすなど、画面の外でする操作は、文より、向きや場所を示す図で伝える。
-  - 確かめ方は principle-discover-predict-learn の「発見できる」。
-- 出どころ: スライド「『いいUI』とは？」の改善例の言い換え。必要な操作を必要なときに伝えること、手順を画面に分けること、画面の外の操作を図で示すことはスライドの改善例から。条件つきの指示を先の選択に置き換えることは解釈で、作者は未確認。
+- When to use: when you want people to move through the steps without getting lost. When the instructions on one screen also describe the actions for later steps.
+- Technique: tell people about each action on the screen where it is needed.
+  - On one screen, show only the actions to take at that point. Move instructions for later steps to the screens for those steps.
+  - If you need a conditional instruction such as "If X, do Y first", have people choose first, and change the next screen based on the choice.
+  - For actions done outside the screen, such as inserting, placing, or holding something over a reader, show the direction or position with a diagram rather than text.
+  - Check with "Discoverable" in principle-discover-predict-learn.
+- Source: restated from an improvement example in the slides "『いいUI』とは？". Telling people about an action when it is needed, splitting the steps across screens, and showing actions outside the screen with diagrams come from the slides' improvement example. Replacing a conditional instruction with an earlier choice is interpretation, and the author has not confirmed it.

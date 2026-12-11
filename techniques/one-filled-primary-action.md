@@ -1,9 +1,9 @@
 # one-filled-primary-action
 
-- 使うとき: 使う人に、画面で次にする操作を迷わず選んでほしいのに、操作の部品が同じ強さで並んでいて、どれが主な操作か見分けにくいとき。
-- 手法: 主な操作を 1 つに決め、その部品だけを強く見せる。
-  - 主な操作は塗りの部品にし、ほかの操作は線だけか文字だけの部品にする。
-  - 色の違いだけで差をつけない。同じくらい目立つ 2 色を並べると、どちらが主か分からない。
-  - 主な操作が 2 つ以上あると思ったら、手順を分ける（one-action-per-step）。
-  - 確かめ方は principle-discover-predict-learn の「発見できる」。
-- 出どころ: スライド「『いいUI』とは？」の改善例の言い換え。主な操作を塗り、ほかを線だけにすることはスライドの改善例から。色の違いだけで差をつけないことは、スライドの問題の指摘から読んだ解釈。主な操作が 2 つ以上なら手順を分けることも解釈で、作者は未確認。
+- When to use: when you want people to choose the next action on the screen without hesitating, but the action components sit side by side with equal weight and it is hard to tell which is the main action.
+- Technique: decide on one main action, and make only its component stand out.
+  - Make the main action a filled component, and the other actions outlined or text-only components.
+  - Do not rely on color differences alone. If two equally prominent colors sit side by side, people cannot tell which is the main one.
+  - If you think there are two or more main actions, split the steps (one-action-per-step).
+  - Check with "Discoverable" in principle-discover-predict-learn.
+- Source: restated from an improvement example in the slides "『いいUI』とは？". Making the main action filled and the others outlined comes from the slides' improvement example. Not relying on color differences alone is interpretation read from a problem the slides point out. Splitting the steps when there are two or more main actions is also interpretation, and the author has not confirmed it.

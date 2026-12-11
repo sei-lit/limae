@@ -1,27 +1,27 @@
 # motion-explains-the-change
 
-- 使うとき: 使う人に、操作で画面がどう変わったかを分かってほしくて、UI に動き（出る・消える・開く・閉じる・押す・投げる）を付けるとき。
-- 手法: 動きは、止まった状態 A から止まった状態 B への変化を説明するためだけに付ける。動きを全部消しても A → B が成り立つようにする。
-  - 使う人が触っていないものは動かさない。例外は、機能を示す小さな動きと、自動の処理の進み具合を示す表示だけ。
-  - 下から来たものは下へ去る。出た向きと逆の向きで消す。
-  - 動きのきっかけはクリック・タップ・キー操作にする。ホバーで開いたり選んだりしない。ホバーは強調の表示だけに使う。
-  - 長さは、変化の大部分が 0.35 秒で終わるようにし、10〜100 ミリ秒ずつ直す（0.25 秒、0.4 秒など）。開くより閉じるを短くしてよい（拡大 0.35 秒・縮小 0.25 秒）。大きな物は 1.0 秒が合うこともある。
-  - 緩急は EaseOutQuint を最初に試す。次に EaseOutQuart か EaseOutExpo。標準の ease-in-out と ease-out は使わない。動き出しにも助走が要るときだけ EaseInOutQuint。
-  - 力が加わった理由の無い動きに、跳ね返りを付けない。勢いよくドラッグして離した物は跳ねてよい。クリックで切り替わる物や、勝手に出る通知の帯は跳ねさせない。
-  - 動いている途中でも操作を受け付け、その場から向きを変えられるようにする。動き終わるまで操作を止めない。
-  - 押した瞬間の表示（押された色など）は遅れなしで出し、離したときだけ時間を掛けて消す。
-  - 投げて止める物は、離した速さから止まる位置を見積もり（下の「投げた先」）、その位置に一番近い止まり先へバネで寄せる。離した位置で止まり先を選ばない。
-  - 一定の速さ（linear）は、流れる文字（マーキー）のように読ませ続ける動きだけに使う。長さではなく速さで決める（40pt/秒）。
-- 値: [記事] は記事の値。[変換] は記事に無く、このリポジトリで換算した値で、計算で確かめた（下の「確かめ方」）。
-  - EaseOutQuint: [記事] 1 − (1 − t)^5。[変換] CSS `cubic-bezier(0.22, 1, 0.36, 1)`、SwiftUI `.timingCurve(0.22, 1, 0.36, 1, duration:)`。
-  - EaseOutQuart / EaseOutExpo / EaseInOutQuint: [変換] `cubic-bezier(0.25, 1, 0.5, 1)` / `cubic-bezier(0.16, 1, 0.3, 1)` / `cubic-bezier(0.83, 0, 0.17, 1)`。
-  - iOS らしいバネ: [記事] UIKit の duration 0.5・減衰比 1.0・初速 0。質量 1、stiffness 約 340.8、damping 約 36.9（ω = 9.23 ÷ 0.5、残り 0.1% で止まったとみなす）。
-    - [変換] SwiftUI は `.interpolatingSpring(mass: 1, stiffness: 340.8, damping: 36.9)`、または `.spring(duration: 0.34, bounce: 0)`。`.spring(duration: 0.5, bounce: 0)` は同じにならない（stiffness 約 158 で、遅い）。
-    - [変換] CSS は `linear(0, 0.013 1.9%, 0.098 5.7%, 0.266 10.9%, 0.472 17.2%, 0.663 24.6%, 0.807 33%, 0.901 42.2%, 0.953 52.3%, 0.98 63.1%, 0.992 74.7%, 0.997 87%, 1)` を 0.5 秒。投げた勢いを引き継ぐときは JS で上の stiffness と damping のバネを計算する。
-    - [記事] 近い形として EaseOutQuint を 0.7 秒前後にしてもよい。
-  - 慣性: [記事] 1 ミリ秒ごとに速さを 0.998 倍（iOS）、約 0.996 倍（macOS）。[変換] web でも同じ値を、経過したミリ秒数で累乗して使う。
-  - 投げた先: [記事] 止まる位置までの距離 = (v ÷ 1000) × r ÷ (1 − r)。v は離したときの速さ（pt/秒）、r は 0.990 を勧める（0.998 も可）。x と y で別々に計算する。
-  - バネの初速: [記事] 初速 = v ÷ (止まり先 − 今の位置)。初速を移動距離に対する割合で受け取る API（UIKit、SwiftUI の `interpolatingSpring` の `initialVelocity`）に渡す。[変換] web で JS のバネを自分で計算するときは、v（px/秒）をそのまま初速にする。
-  - [変換] web では、状態の切り替えに CSS の transition を使う。transition は途中で戻すとその位置から戻るが、`@keyframes` のアニメーションは最初からやり直すので、切り替えには使わない。動いている間に `pointer-events: none` などで操作を止めない。
-  - 確かめ方: cubic-bezier は元の式との差を 1001 点で測った（Quint 1.1%、Quart 0.6%、Expo 1.2%、InOutQuint 3.2%、いずれも移動距離に対して）。SwiftUI のバネは Swift で `Spring` の stiffness と settlingDuration を出して比べた。CSS の `linear()` はバネの式との差が 0.9% 以下。バネ 0.5 秒と EaseOutQuint 0.7 秒の差は最大 9%。
-- 出どころ: usagimaru「UIアニメーションを心地よくするための匙加減」（ https://clickandmagic.com/notes/the_art_of_ui_animation ）の言い換え。記事は UIKit と Core Animation の例で書かれている。投げた先とバネの初速は、記事が Apple の WWDC18「Designing Fluid Interfaces」の手法として紹介しているもの。値の [変換] は、記事に無い CSS と SwiftUI への換算で、記事の作者は確認していない。
+- When to use: when you want people to understand how the screen changed after an action, and you add motion to the UI (appearing, disappearing, opening, closing, pressing, flinging).
+- Technique: add motion only to explain the change from a resting state A to a resting state B. A → B must still work if all motion is removed.
+  - Do not move things the person did not touch. The exceptions are small motions that show what something does, and indicators that show the progress of automatic processing.
+  - What came in from below leaves downward. Remove things in the direction opposite to the one they came from.
+  - Trigger motion with a click, tap, or key press. Do not open or select things on hover. Use hover only to show emphasis.
+  - For duration, have most of the change finish in 0.35 seconds, and adjust in steps of 10–100 milliseconds (0.25 seconds, 0.4 seconds, and so on). Closing may be shorter than opening (0.35 seconds to expand, 0.25 seconds to shrink). For large objects, 1.0 seconds can fit.
+  - For easing, try EaseOutQuint first, then EaseOutQuart or EaseOutExpo. Do not use the standard ease-in-out or ease-out. Use EaseInOutQuint only when the start of the motion also needs a run-up.
+  - Do not add a bounce to motion that has no applied force behind it. Something dragged hard and released may bounce. Things that switch on a click, and notification banners that appear on their own, do not bounce.
+  - Accept input even during motion, and let the motion change direction from where it is. Do not block input until the motion ends.
+  - Show the pressed state (a pressed color and so on) with no delay, and take time only when it fades on release.
+  - For something flung to a stop, estimate where it will stop from the release velocity ("Where a fling lands" below), and pull it with a spring to the stopping point nearest that position. Do not choose the stopping point from the release position.
+  - Use constant speed (linear) only for motion that people keep reading, such as scrolling text (a marquee). Set it by speed, not duration (40pt/s).
+- Values: [Article] marks values from the article. [Converted] marks values that are not in the article and that this repository converted, checked by calculation ("How these were checked" below).
+  - EaseOutQuint: [Article] 1 − (1 − t)^5. [Converted] CSS `cubic-bezier(0.22, 1, 0.36, 1)`, SwiftUI `.timingCurve(0.22, 1, 0.36, 1, duration:)`.
+  - EaseOutQuart / EaseOutExpo / EaseInOutQuint: [Converted] `cubic-bezier(0.25, 1, 0.5, 1)` / `cubic-bezier(0.16, 1, 0.3, 1)` / `cubic-bezier(0.83, 0, 0.17, 1)`.
+  - An iOS-like spring: [Article] UIKit duration 0.5, damping ratio 1.0, initial velocity 0. Mass 1, stiffness about 340.8, damping about 36.9 (ω = 9.23 ÷ 0.5, treating it as stopped when 0.1% remains).
+    - [Converted] In SwiftUI, `.interpolatingSpring(mass: 1, stiffness: 340.8, damping: 36.9)`, or `.spring(duration: 0.34, bounce: 0)`. `.spring(duration: 0.5, bounce: 0)` is not the same (its stiffness is about 158, so it is slower).
+    - [Converted] In CSS, `linear(0, 0.013 1.9%, 0.098 5.7%, 0.266 10.9%, 0.472 17.2%, 0.663 24.6%, 0.807 33%, 0.901 42.2%, 0.953 52.3%, 0.98 63.1%, 0.992 74.7%, 0.997 87%, 1)` over 0.5 seconds. To carry over the momentum of a fling, compute a spring with the stiffness and damping above in JS.
+    - [Article] As a close shape, EaseOutQuint at about 0.7 seconds also works.
+  - Inertia: [Article] multiply the velocity by 0.998 every millisecond (iOS), or by about 0.996 (macOS). [Converted] On the web, use the same values raised to the power of the elapsed milliseconds.
+  - Where a fling lands: [Article] distance to the stopping position = (v ÷ 1000) × r ÷ (1 − r). v is the velocity at release (pt/s), and r of 0.990 is recommended (0.998 also works). Compute x and y separately.
+  - Initial spring velocity: [Article] initial velocity = v ÷ (stopping point − current position). Pass it to APIs that take the initial velocity as a fraction of the distance to travel (UIKit, and `initialVelocity` of SwiftUI's `interpolatingSpring`). [Converted] When computing a spring yourself in JS on the web, use v (px/s) as the initial velocity as it is.
+  - [Converted] On the web, use CSS transitions to switch states. A transition reversed partway goes back from where it is, but an `@keyframes` animation starts over from the beginning, so do not use it for switching. Do not block input during motion with `pointer-events: none` or similar.
+  - How these were checked: each cubic-bezier was compared with the original formula at 1001 points (Quint 1.1%, Quart 0.6%, Expo 1.2%, InOutQuint 3.2%, each relative to the distance moved). The SwiftUI springs were compared by computing the stiffness and settlingDuration of `Spring` in Swift. The CSS `linear()` differs from the spring formula by 0.9% or less. The 0.5-second spring and the 0.7-second EaseOutQuint differ by up to 9%.
+- Source: restated from usagimaru, "UIアニメーションを心地よくするための匙加減" ( https://clickandmagic.com/notes/the_art_of_ui_animation ). The article's examples are written for UIKit and Core Animation. Where a fling lands and the initial spring velocity are what the article introduces as techniques from Apple's WWDC18 "Designing Fluid Interfaces". The [Converted] values are conversions to CSS and SwiftUI that are not in the article, and the article's author has not checked them.

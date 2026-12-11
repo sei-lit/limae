@@ -1,9 +1,9 @@
 # pitch-surface-custom-look
 
-- 使うとき: 告知・キャンペーンなど訴求の UI（帯、ポップアップ）に目を留めてほしいのに、既存の部品だけで組むと目立たないとき。
-- 手法: 見せる所は既存の部品に縛られずに、その用途のために作る。触って使う所は、慣れた形のまま使いやすくする。
-  - 枠線・塗り・飾りは、その UI 専用に作る。参考の画像があれば、それに寄せる。
-  - ボタンなど操作の部品は、デザインシステムのものをそのまま使う。
-  - 値が変わる文字は画像にせず、コードで出す。
-  - 作り込んだ飾りにも、役割の 1 文が要る（principle-justify-every-element）。
-- 出どころ: 作者の発言と決定。見せる所と触る所を分けて考える形は、講演（https://gamemakers.jp/article/2026_12_02_152567/ ）との対応で、解釈。
+- When to use: when you want people to notice promotional UI (banners, pop-ups) for announcements, campaigns, and so on, but building it only from existing components does not make it stand out.
+- Technique: build the parts people look at for this purpose, without being bound by existing components. Keep the parts people touch in their familiar form and easy to use.
+  - Make the borders, fills, and decoration for this UI only. If there is a reference image, match it.
+  - For buttons and other interactive components, use the design system's components as they are.
+  - Render text whose value changes in code, not as an image.
+  - Even elaborate decoration needs a one-sentence role (principle-justify-every-element).
+- Source: the author's remarks and decisions. Separating the parts people look at from the parts people touch is interpretation, based on a correspondence with the talk (https://gamemakers.jp/article/2026_12_02_152567/ ).

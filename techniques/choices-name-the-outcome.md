@@ -1,10 +1,10 @@
 # choices-name-the-outcome
 
-- 使うとき: 使う人に、選ぶ前に、選んだあと何が起きるかを分かってほしいとき。問いを長い説明の文で書き、答えを「はい / いいえ」で選ばせているとき。
-- 手法: 問いを短い見出しにし、選択肢の文言を、選んだあとに起きることの名前にする。
-  - 見出しには、何を選ぶのかを書く。「選んでください」だけにしない。
-  - 選択肢が「はい / いいえ」だけだと、問いを読み返さないと何が起きるか分からない。選択肢ごとに、何をするかを書く。
-  - 選択肢ごとに、中身を表すアイコンを添えてよい。アイコンだけにはしない。
-  - 問いや選択肢に、使う人が聞き慣れない語（作り手の側の呼び名や、正式名だけで通じない名前）を使わない。
-  - 確かめ方は principle-discover-predict-learn の「予測できる」。文言の縮め方は principle-copy-from-the-role。
-- 出どころ: スライド「『いいUI』とは？」の改善例の言い換え。問いを見出しにすること、選択肢を選んだあとの行為の名前にすること、アイコンを添えること、聞き慣れない語を避けることは、スライドの改善例と問題の指摘から。アイコンだけにしないこと、聞き慣れない語の例は解釈で、作者は未確認。
+- When to use: when you want people to know, before they choose, what will happen after they choose. When the question is written as a long explanatory sentence and the answers are "Yes / No".
+- Technique: make the question a short heading, and make the copy of each choice the name of what happens after choosing it.
+  - In the heading, say what is being chosen. Do not write only "Please choose".
+  - If the choices are only "Yes / No", people cannot tell what will happen without rereading the question. For each choice, say what it does.
+  - You may add an icon that shows what each choice is. Do not use the icon alone.
+  - Do not use words people are not used to hearing (the maker's internal names, or formal names that do not make sense on their own) in the question or the choices.
+  - Check with "Predictable" in principle-discover-predict-learn. To shorten the copy, use principle-copy-from-the-role.
+- Source: restated from an improvement example in the slides "『いいUI』とは？". Making the question a heading, naming each choice after the action that follows, adding icons, and avoiding unfamiliar words come from the slides' improvement example and the problems the slides point out. Not using an icon alone, and the examples of unfamiliar words, are interpretation, and the author has not confirmed them.
