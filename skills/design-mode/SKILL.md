@@ -76,7 +76,7 @@ If pstack is installed, read the pstack skill named for each situation below. If
 
 ## Connecting to norma
 
-In a project with Swift source, after writing or changing screen code and before reporting the work as done, read `norma.md` in the same folder as this file with Read, and run norma by the rules there. norma is a separate tool that checks by machine the minimum that breaks a design when violated, and the project's design system. If it is not installed, say so in one line and continue.
+In a project with Swift source, after writing or changing screen code and before reporting the work as done, read `norma.md` in the same folder as this file with Read, and run norma as described there. norma is a separate tool that checks by machine the minimum rules whose violation breaks a design, and the project's design system. If it is not installed, say so in one line and continue.
 
 ## Principles
 
