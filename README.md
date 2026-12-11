@@ -2,7 +2,7 @@
 
 English | [日本語](README.ja.md)
 
-A Claude Code plugin that packages the rules an agent follows when it makes design decisions, together with a collection of expression techniques. Use it so that every expression is decided by working back from the purpose, and so that the design has no element placed without a reason and no originality that is only decoration. Its structure follows [pstack](https://github.com/cursor/plugins/tree/main/pstack). It has one entry mode; ten principles, each holding one rule; a `techniques/` folder that collects expression techniques; add-technique, which adds a technique; research-existing-designs, which collects existing designs and turns them into patterns; one worker.md for handing work to another agent; and one setup for using the plugin with pstack.
+A Claude Code plugin that packages the rules an agent follows when it makes design decisions, together with a collection of expression techniques. Use it so that every expression is decided by working back from the purpose, and so that the design has no element placed without a reason and no decoration added only to look original. Its structure follows [pstack](https://github.com/cursor/plugins/tree/main/pstack). It has one entry mode; ten principles, each holding one rule; a `techniques/` folder that collects expression techniques; add-technique, which adds a technique; research-existing-designs, which collects existing designs and turns them into patterns; one worker.md for handing work to another agent; and one setup for using the plugin with pstack.
 
 ## Install
 
@@ -17,9 +17,9 @@ To try it without installing, run `claude --plugin-dir <path to this repository>
 
 Type `/limae:design-mode`, then write what to make and the state you want viewers and users to reach. The mode gives the agent the goal, the places where order is fixed and why, and the completion criteria. It leaves the method to the agent.
 
-- Goal: decide every expression by working back from the purpose. The purpose has two parts: the state the viewer or user should reach, and what the image and tone of the product or brand aim for. Originality comes from combining patterns that already exist.
-- Order: the purpose comes first. If the request does not make the purpose clear, ask and stop. Before choosing a form, look at the range of kinds of difference between options. Check only after all expression has been placed. Split idea generation across subagents only where that helps, for example when the ideas keep leaning toward the first one.
-- Completion criteria: no remaining element can be removed while the purpose is still met. The design has been rendered in the real medium and conditions (width, light and dark appearance, motion, and so on) and checked by eye. For UI, it passes function → value → brand, in that order. No fact that is not in the request has been invented. Anything that could not be judged has not been passed on a guess; it is written down as not evaluated.
+- Goal: decide every expression by working back from the purpose. The purpose has two parts: the state the viewer or user should reach, and the image and tone the product or brand aims for. Originality comes from combining patterns that already exist.
+- Order: the purpose comes first. If the request does not make the purpose clear, ask and stop. Before choosing a form, look at the range of options by the ways they can differ. Check after the expression is in place. Split idea generation across subagents only where that helps, for example when the ideas keep leaning toward the first one.
+- Completion criteria: no remaining element can be removed while the purpose is still met. The design has been rendered in the real medium and conditions (width, light and dark appearance, motion, and so on) and checked by eye. For UI, it passes function → value → brand, in that order. No fact that is not in the request has been invented. Anything that could not be judged is marked as not evaluated, not passed on a guess.
 - When rules conflict: design-mode says which one wins (facts > design system > function > value > brand, and so on).
 - The agent may show only the rendered screen to a subagent that has none of the work's context, and have it point out what was missed. Whether to do this is up to the agent.
 
@@ -92,5 +92,5 @@ Expression techniques are listed one per line in `techniques/README.md`. Buildin
 
 - The author's remarks and examples: what the author said in UI design reviews, and screens the author made.
 - The talk: ゲームメーカーズ, "オリジナリティとは“奇をてらう”ことにあらず" (an article about a talk at IDC2026) https://gamemakers.jp/article/2026_12_02_152567/ . It is about planning games, and limae reads it as applying to UI design. The talk's figures and text are not included.
-- The slides: "『いいUI』とは？" (a 30-slide deck made for the public). Used as the core of the thinking about UI. The slides' text and examples (screens of specific devices and apps, names of services) are not included.
+- The slides: "『いいUI』とは？" (a 30-slide public deck). It is the core of how limae thinks about UI. The slides' text and examples (screens of specific devices and apps, names of services) are not included.
 - The article: usagimaru, "UIアニメーションを心地よくするための匙加減" https://clickandmagic.com/notes/the_art_of_ui_animation . The source of the technique motion-explains-the-change. The article's examples use UIKit and Core Animation, so the CSS and SwiftUI values were converted here. The article's text and figures are not included.
