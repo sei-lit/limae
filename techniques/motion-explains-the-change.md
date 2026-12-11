@@ -18,7 +18,7 @@
   - An iOS-like spring: [Article] UIKit duration 0.5, damping ratio 1.0, initial velocity 0. Mass 1, stiffness about 340.8, damping about 36.9 (ω = 9.23 ÷ 0.5, treating it as stopped when 0.1% remains).
     - [Converted] In SwiftUI, `.interpolatingSpring(mass: 1, stiffness: 340.8, damping: 36.9)`, or `.spring(duration: 0.34, bounce: 0)`. `.spring(duration: 0.5, bounce: 0)` is not the same (its stiffness is about 158, so it is slower).
     - [Converted] In CSS, `linear(0, 0.013 1.9%, 0.098 5.7%, 0.266 10.9%, 0.472 17.2%, 0.663 24.6%, 0.807 33%, 0.901 42.2%, 0.953 52.3%, 0.98 63.1%, 0.992 74.7%, 0.997 87%, 1)` over 0.5 seconds. To carry over the momentum of a fling, compute a spring with the stiffness and damping above in JS.
-    - [Article] As a close shape, EaseOutQuint at about 0.7 seconds also works.
+    - [Article] As a close approximation, EaseOutQuint at about 0.7 seconds also works.
   - Inertia: [Article] multiply the velocity by 0.998 every millisecond (iOS), or by about 0.996 (macOS). [Converted] On the web, use the same values raised to the power of the elapsed milliseconds.
   - Where a fling lands: [Article] distance to the stopping position = (v ÷ 1000) × r ÷ (1 − r). v is the velocity at release (pt/s), and r of 0.990 is recommended (0.998 also works). Compute x and y separately.
   - Initial spring velocity: [Article] initial velocity = v ÷ (stopping point − current position). Pass it to APIs that take the initial velocity as a fraction of the distance to travel (UIKit, and `initialVelocity` of SwiftUI's `interpolatingSpring`). [Converted] When computing a spring yourself in JS on the web, use v (px/s) as the initial velocity as it is.
